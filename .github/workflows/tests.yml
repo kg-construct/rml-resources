@@ -19,7 +19,6 @@ jobs:
       with:
         python-version: "3.15"
         cache: pip
-        cache-dependency-path: shapes/requirements.txt
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
